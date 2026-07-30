@@ -12,7 +12,7 @@ termux-setup-storage
 mkdir -p ~/storage/shared/MyServer/htdocs
 rm -rf $PREFIX/share/apache2/default-site/htdocs
 ln -s ~/storage/shared/MyServer/htdocs $PREFIX/share/apache2/default-site/htdocs
-ln -sf $PREFIX/share/phpmyadmin ~/storage/shared/MyServer/htdocs/phpmyadmin
+cp -rL $PREFIX/share/phpmyadmin ~/storage/shared/MyServer/htdocs/
 
 # PHP এরর ফিক্স
 echo "error_reporting = E_ALL & ~E_DEPRECATED & ~E_STRICT" > $PREFIX/lib/php.ini
